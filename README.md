@@ -14,7 +14,7 @@ under **Assets**.
 | MultiCOMP | Compressor with classic hardware-style types | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MultiCOMP-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/multicomp) |
 | FULLness EQ | Equalizer | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=FULLnessEQ-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/fullnesseq) |
 | SmoothCLIP | Hard / soft clipper | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=SmoothCLIP-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/smoothclip) |
-| TransLIMIT | Mastering limiter | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=TransLIMIT-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/mroso) |
+| TransLIMIT | Mastering limiter | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=TransLIMIT-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/translimit) |
 | MultiSTRIP | Channel strip rack, plus every module as its own plugin | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MultiSTRIP-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/multistrip) |
 | BandCOMP | 3-band multiband compressor | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=BandCOMP-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/bandcomp) |
 | AdaptDS | Adaptive de-esser | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=AdaptDS-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/adaptds) |
