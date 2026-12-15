@@ -6,28 +6,36 @@ The plugins' source code is not public; this repository only holds the downloads
 ## Download
 
 Open [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases) and pick the newest
-release of the plugin you want, or use the links below. Each release has a `...-Windows-VST3.zip` file
-under **Assets**.
+release of the plugin you want, or use the links below. Under **Assets**, each release has a
+`...-Windows-Setup.exe` installer (recommended) and a `...-Windows-VST3.zip` for installing by hand.
 
 | Plugin | What it is | Latest download | Buy a license |
 |---|---|---|---|
-| MultiCOMP | Compressor with classic hardware-style types | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MultiCOMP-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/multicomp) |
-| FULLness EQ | Equalizer | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=FULLnessEQ-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/fullnesseq) |
-| SmoothCLIP | Hard / soft clipper | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=SmoothCLIP-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/smoothclip) |
-| TransLIMIT | Mastering limiter | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=TransLIMIT-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/translimit) |
-| MultiSTRIP | Channel strip rack, plus every module as its own plugin | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MultiSTRIP-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/multistrip) |
-| BandCOMP | 3-band multiband compressor | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=BandCOMP-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/bandcomp) |
-| AdaptDS | Adaptive de-esser | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=AdaptDS-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/adaptds) |
-| MatchPHASE | Phase alignment against a sidechain | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MatchPHASE-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/matchphase) |
-| VocalSTRIP | Vocal channel strip | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=VocalSTRIP-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/vocalstrip) |
-| CleanGATE | Noise gate | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=CleanGATE-v&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/cleangate) |
+| MultiCOMP | Compressor with classic hardware-style types | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MultiCOMP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/multicomp) |
+| FULLness EQ | Equalizer | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=FULLnessEQ&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/fullnesseq) |
+| SmoothCLIP | Hard / soft clipper | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=SmoothCLIP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/smoothclip) |
+| TransLIMIT | Mastering limiter | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=TransLIMIT&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/translimit) |
+| MultiSTRIP | Channel strip rack, plus every module as its own plugin | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MultiSTRIP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/multistrip) |
+| BandCOMP | 3-band multiband compressor | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=BandCOMP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/bandcomp) |
+| AdaptDS | Adaptive de-esser | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=AdaptDS&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/adaptds) |
+| MatchPHASE | Phase alignment against a sidechain | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MatchPHASE&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/matchphase) |
+| VocalSTRIP | Vocal channel strip | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=VocalSTRIP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/vocalstrip) |
+| CleanGATE | Noise gate | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=CleanGATE&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/cleangate) |
 
 ## Install
 
-1. Download the zip and unzip it.
-2. Copy the `.vst3` bundle (for MultiSTRIP, also the `MultiSTRIP Modules` folder) to
-   `C:\Program Files\Common Files\VST3`.
+1. Download `<Plugin>-vX.Y.Z-Windows-Setup.exe` and run it. It's signed by Celeryfox, and Windows asks for
+   permission because plugins are installed for every user of the PC.
+2. Click through the steps. The installer puts the plugin in `C:\Program Files\Common Files\VST3`
+   (for MultiSTRIP, the rack and all 20 module plugins), adds the user manual to **Start > Celeryfox**,
+   and adds an uninstaller.
 3. Rescan plugins in your DAW.
+
+To update, run the newer installer. To uninstall, use **Settings > Apps > Installed apps > <Plugin> (Celeryfox)**.
+Your presets (in `Documents\Celeryfox`), license and saved sessions are kept.
+
+**Without the installer:** download the zip, unzip it and copy the `.vst3` bundle (for MultiSTRIP, also the
+`MultiSTRIP Modules` folder) to `C:\Program Files\Common Files\VST3`. Then rescan plugins in your DAW.
 
 Every plugin runs fully featured for 20 days. To keep using it, buy a license on Gumroad and enter the
 key from your receipt: click the fox logo at the top left of the plugin, then **Activate**.
