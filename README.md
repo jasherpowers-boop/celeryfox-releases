@@ -28,7 +28,7 @@ release of the plugin you want, or use the links below. Under **Assets**, each r
 1. Download `<Plugin>-vX.Y.Z-Windows-Setup.exe` and run it. It's signed by Celeryfox, and Windows asks for
    permission because plugins are installed for every user of the PC.
 2. Click through the steps. The installer puts the plugin in `C:\Program Files\Common Files\VST3`
-   (for MultiSTRIP, the rack and all 20 module plugins), adds the user manual to **Start > Celeryfox**,
+   (for MultiSTRIP, the rack and all 30 module plugins), adds the user manual to **Start > Celeryfox**,
    and adds an uninstaller.
 3. Rescan plugins in your DAW.
 
