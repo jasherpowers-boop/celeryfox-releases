@@ -21,6 +21,7 @@ release of the plugin you want, or use the links below. Under **Assets**, each r
 | MatchPHASE | Phase alignment against a sidechain | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MatchPHASE&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/matchphase) |
 | VocalSTRIP | Vocal channel strip | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=VocalSTRIP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/vocalstrip) |
 | CleanGATE | Noise gate | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=CleanGATE&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/cleangate) |
+| FreqSPACE | Sidechain spectral ducking that makes room for a lead track | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=FreqSPACE&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/freqspace) |
 
 ## Install
 
