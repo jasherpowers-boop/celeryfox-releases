@@ -11,19 +11,19 @@ release of the plugin you want, or use the links below. Under **Assets**, each r
 
 | Plugin | What it is | Latest download | Buy a license |
 |---|---|---|---|
-| MultiCOMP | Compressor with classic hardware-style types | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MultiCOMP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/multicomp) |
-| FULLness EQ | Equalizer | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=FULLnessEQ&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/fullnesseq) |
-| SmoothCLIP | Hard / soft clipper | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=SmoothCLIP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/smoothclip) |
-| TransLIMIT | Mastering limiter | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=TransLIMIT&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/translimit) |
-| MultiSTRIP | Channel strip rack, plus every module as its own plugin | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MultiSTRIP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/multistrip) |
-| BandCOMP | 3-band multiband compressor | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=BandCOMP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/bandcomp) |
 | AdaptDS | Adaptive de-esser | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=AdaptDS&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/adaptds) |
-| MatchPHASE | Phase alignment against a sidechain | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MatchPHASE&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/matchphase) |
-| VocalSTRIP | Vocal channel strip | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=VocalSTRIP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/vocalstrip) |
+| BandCOMP | 3-band multiband compressor | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=BandCOMP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/bandcomp) |
+| CFEQ | Clean 24-band parametric EQ with dynamic EQ, M/S, linear phase and Match EQ | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=CFEQ&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/cfeq) |
 | CleanGATE | Noise gate | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=CleanGATE&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/cleangate) |
 | FreqSPACE | Sidechain spectral ducking that makes room for a lead track | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=FreqSPACE&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/freqspace) |
-| CFEQ | Clean 24-band parametric EQ with dynamic EQ, M/S, linear phase and Match EQ | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=CFEQ&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/cfeq) |
+| FULLness EQ | Equalizer | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=FULLnessEQ&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/fullnesseq) |
+| MatchPHASE | Phase alignment against a sidechain | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MatchPHASE&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/matchphase) |
+| MultiCOMP | Compressor with classic hardware-style types | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MultiCOMP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/multicomp) |
+| MultiSTRIP | Channel strip rack, plus every module as its own plugin | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=MultiSTRIP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/multistrip) |
+| SmoothCLIP | Hard / soft clipper | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=SmoothCLIP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/smoothclip) |
+| TransLIMIT | Mastering limiter | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=TransLIMIT&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/translimit) |
 | Vintage EQ Suite | Five hardware-style vintage EQs, each its own plugin: PassiveTUBE, CurveFOX, XformEQ, SwissEQ and JapaneseEQ. One installer, one license key | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=VintageEQSuite&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/vintageeqsuite) |
+| VocalSTRIP | Vocal channel strip | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=VocalSTRIP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/vocalstrip) |
 
 ## Install
 
