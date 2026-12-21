@@ -23,6 +23,7 @@ release of the plugin you want, or use the links below. Under **Assets**, each r
 | CleanGATE | Noise gate | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=CleanGATE&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/cleangate) |
 | FreqSPACE | Sidechain spectral ducking that makes room for a lead track | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=FreqSPACE&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/freqspace) |
 | CFEQ | Clean 24-band parametric EQ with dynamic EQ, M/S, linear phase and Match EQ | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=CFEQ&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/cfeq) |
+| Vintage EQ Suite | Five hardware-style vintage EQs, each its own plugin: PassiveTUBE, CurveFOX, XformEQ, SwissEQ and JapaneseEQ. One installer, one license key | Coming soon | Coming soon |
 
 ## Install
 
