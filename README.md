@@ -23,6 +23,7 @@ release of the plugin you want, or use the links below. Under **Assets**, each r
 | SmoothCLIP | Hard / soft clipper | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=SmoothCLIP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/smoothclip) |
 | TransLIMIT | Mastering limiter | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=TransLIMIT&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/translimit) |
 | Vintage EQ Suite | Five hardware-style vintage EQs, each its own plugin: PassiveTUBE, CurveFOX, XformEQ, SwissEQ and JapaneseEQ. One installer, one license key | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=VintageEQSuite&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/vintageeqsuite) |
+| VocalLINK | Linked vocal mixing: the busses make room for the lead vocal by themselves | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=VocalLINK&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/vocallink) |
 | VocalSTRIP | Vocal channel strip | [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases?q=VocalSTRIP&expanded=true) | [Gumroad](https://celeryfox.gumroad.com/l/vocalstrip) |
 
 ## Install
