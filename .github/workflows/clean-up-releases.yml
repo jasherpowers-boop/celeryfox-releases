@@ -1,0 +1,31 @@
+name: Clean up old releases
+
+# Run it by hand: Actions > Clean up old releases > Run workflow.
+# Box empty = only lists the old releases. Box says DELETE = deletes them for good.
+# The newest version of every plugin always stays.
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: "Leave empty to only see the list. Type DELETE to delete the old releases."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clean-up-releases
+
+jobs:
+  clean-up:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: List or delete old releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CONFIRM: ${{ inputs.confirm }}
+        run: python3 .github/clean_up_releases.py
