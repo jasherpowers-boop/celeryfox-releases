@@ -9,8 +9,8 @@ Open [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases
 release of the plugin you want, or use the links below. Under **Assets**, each release has a
 `...-Windows-Setup.exe` installer (recommended) and a `...-Windows-VST3.zip` for installing by hand.
 
-**Now for Mac:** a release with a `...-Mac.pkg` file also runs on Macs with macOS 11 or later, Apple chip or Intel. The Mac
-versions are being released one by one, starting with SmoothCLIP.
+**Now for Mac:** a release with a `...-Mac.pkg` file also runs on Macs with macOS 11 or later, Apple chip or Intel. Every plugin
+below has one, except the Vintage EQ Suite, whose Mac version is coming next.
 
 | Plugin | What it is | Latest download | Buy a license |
 |---|---|---|---|
