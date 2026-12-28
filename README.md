@@ -1,6 +1,6 @@
 # Celeryfox plugins: downloads
 
-Windows (x64) VST3 audio plugins by Celeryfox. Every release of every plugin is published here.
+Audio plugins by Celeryfox for Windows (VST3) and Mac (Audio Unit and VST3). Every release of every plugin is published here.
 The plugins' source code is not public; this repository only holds the downloads.
 
 ## Download
@@ -8,6 +8,9 @@ The plugins' source code is not public; this repository only holds the downloads
 Open [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases) and pick the newest
 release of the plugin you want, or use the links below. Under **Assets**, each release has a
 `...-Windows-Setup.exe` installer (recommended) and a `...-Windows-VST3.zip` for installing by hand.
+
+**Now for Mac:** a release with a `...-Mac.pkg` file also runs on Macs with macOS 11 or later, Apple chip or Intel. The Mac
+versions are being released one by one, starting with SmoothCLIP.
 
 | Plugin | What it is | Latest download | Buy a license |
 |---|---|---|---|
@@ -29,7 +32,7 @@ release of the plugin you want, or use the links below. Under **Assets**, each r
 | VocalLINK | Makes the band step back for the lead vocal by itself. Put one copy on the vocal and one on each music bus: they link without sidechain routing, and three knobs on the vocal copy control it all | [v1.0.4](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VocalLINK-v1.0.4) | [Gumroad](https://celeryfox.gumroad.com/l/vocallink) |
 | VocalSTRIP | Complete vocal chain in one window: seven switchable consoles, a gate that knows a voice from bleed, two dynamic EQs, two compressors, adaptive de-esser, delay, reverb and clipper. Drag the modules into any order | [v1.10.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VocalSTRIP-v1.10.0) | [Gumroad](https://celeryfox.gumroad.com/l/vocalstrip) |
 
-## Install
+## Install on Windows
 
 1. Download `<Plugin>-vX.Y.Z-Windows-Setup.exe` and run it. It's signed by Celeryfox, and Windows asks for
    permission because plugins are installed for every user of the PC.
@@ -43,6 +46,19 @@ Your presets (in `Documents\Celeryfox`), license and saved sessions are kept.
 
 **Without the installer:** download the zip, unzip it and copy the `.vst3` bundle (for MultiSTRIP, also the
 `MultiSTRIP Modules` folder) to `C:\Program Files\Common Files\VST3`. Then rescan plugins in your DAW.
+
+## Install on a Mac
+
+1. Close your DAW, download `<Plugin>-vX.Y.Z-Mac.pkg` and open it. It's signed by Celeryfox and checked by Apple. macOS asks for
+   your password because plugins are installed for every user of the Mac.
+2. Click through the steps. You get the **Audio Unit** (Logic Pro, GarageBand) and the **VST3** (most other DAWs), and can untick
+   the one you don't need.
+3. Open your DAW. The first time, it can take a moment while it checks the new plugin.
+
+To update, run the newer installer. To uninstall, move the plugin's files from `/Library/Audio/Plug-Ins/Components` and
+`/Library/Audio/Plug-Ins/VST3` to the Trash.
+
+## Trial and license
 
 Every plugin runs fully featured for 20 days. To keep using it, buy a license on Gumroad and enter the
 key from your receipt: click the fox logo at the top left of the plugin, then **Activate**.
