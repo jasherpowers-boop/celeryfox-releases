@@ -1,0 +1,215 @@
+{
+ "format": 1,
+ "products": {
+  "AdaptDS": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/AdaptDS-v1.6.2",
+    "version": "1.6.2",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/AdaptDS-v1.6.2",
+    "version": "1.6.2",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "BandCOMP": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v1.10.0",
+    "version": "1.10.0",
+    "whatsNew": "The plugin now tells you when a sidechain isn't doing anything: EXT SC pulses when a kick (or any track) arrives while the button is off, and a note appears when EXT SC is on but your DAW has nothing routed or nothing is coming in. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v1.10.0",
+    "version": "1.10.0",
+    "whatsNew": "The plugin now tells you when a sidechain isn't doing anything: EXT SC pulses when a kick (or any track) arrives while the button is off, and a note appears when EXT SC is on but your DAW has nothing routed or nothing is coming in. The sound and your saved sessions stay the same."
+   }
+  },
+  "CFEQ": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CFEQ-v1.3.1",
+    "version": "1.3.1",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CFEQ-v1.3.1",
+    "version": "1.3.1",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "CleanGATE": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CleanGATE-v1.5.2",
+    "version": "1.5.2",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CleanGATE-v1.5.2",
+    "version": "1.5.2",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "FULLnessEQ": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FULLnessEQ-v1.9.1",
+    "version": "1.9.1",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FULLnessEQ-v1.9.1",
+    "version": "1.9.1",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "FreqSPACE": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FreqSPACE-v1.0.4",
+    "version": "1.0.4",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FreqSPACE-v1.0.4",
+    "version": "1.0.4",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "LushSPACE": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/LushSPACE-v1.2.2",
+    "version": "1.2.2",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/LushSPACE-v1.2.2",
+    "version": "1.2.2",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "MatchPHASE": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MatchPHASE-v1.4.5",
+    "version": "1.4.5",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MatchPHASE-v1.4.5",
+    "version": "1.4.5",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "MultiCOMP": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiCOMP-v1.15.0",
+    "version": "1.15.0",
+    "whatsNew": "Two new ways to sidechain. SC BEAT ducks in time with your song without any sidechain track: switch it on and pick 1/4, 1/8 and so on, and it follows your DAW's tempo. SC EQ turns the lower window into an EQ curve with eight bands, so you decide exactly what the compressor reacts to. SC EQ replaces the SC HPF knob: older songs that used that knob need a low cut in SC EQ instead."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiCOMP-v1.15.0",
+    "version": "1.15.0",
+    "whatsNew": "Two new ways to sidechain. SC BEAT ducks in time with your song without any sidechain track: switch it on and pick 1/4, 1/8 and so on, and it follows your DAW's tempo. SC EQ turns the lower window into an EQ curve with eight bands, so you decide exactly what the compressor reacts to. SC EQ replaces the SC HPF knob: older songs that used that knob need a low cut in SC EQ instead."
+   }
+  },
+  "MultiSTRIP": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v3.9.1",
+    "version": "3.9.1",
+    "whatsNew": "Now also for Mac: one signed installer with the rack and all 30 module plugins, as Audio Units (Logic Pro, GarageBand) and VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v3.9.1",
+    "version": "3.9.1",
+    "whatsNew": "Now also for Mac: one signed installer with the rack and all 30 module plugins, as Audio Units (Logic Pro, GarageBand) and VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "SmoothCLIP": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/SmoothCLIP-v2.1.0",
+    "version": "2.1.0",
+    "whatsNew": "The Input knob now also turns down, to -12 dB, so you can bring a hot track into the clipper without a separate gain plugin. 0 dB is at 12 o'clock and is still the default. If you automated Input in an older project, check that automation, because the knob's range changed."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/SmoothCLIP-v2.1.0",
+    "version": "2.1.0",
+    "whatsNew": "The Input knob now also turns down, to -12 dB, so you can bring a hot track into the clipper without a separate gain plugin. 0 dB is at 12 o'clock and is still the default. If you automated Input in an older project, check that automation, because the knob's range changed."
+   }
+  },
+  "TapeFOX": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.1.1",
+    "version": "1.1.1",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.1.1",
+    "version": "1.1.1",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "ToneFOX": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ToneFOX-v1.0.3",
+    "version": "1.0.3",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ToneFOX-v1.0.3",
+    "version": "1.0.3",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "TransLIMIT": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v1.7.2",
+    "version": "1.7.2",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v1.7.2",
+    "version": "1.7.2",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "VintageEQSuite": {
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VintageEQSuite-v1.2.0",
+    "plugins": {
+     "BodyEQ": "1.0.2",
+     "ColossusEQ": "1.0.1",
+     "CurveFOX": "1.0.2",
+     "JapaneseEQ": "1.0.1",
+     "MassterEQ": "1.0.0",
+     "PassiveTUBE": "1.0.1",
+     "ScarletFOX": "1.0.1",
+     "SwissEQ": "1.0.1",
+     "XformEQ": "1.0.1"
+    },
+    "version": "1.2.0",
+    "whatsNew": "Two new EQs, free for suite owners: MassterEQ, a passive tube EQ with a mixing and a mastering unit in one plugin, and ColossusEQ, a very clean modular mastering EQ. CurveFOX and BodyEQ now always keep the left and right settings apart when a session saved with Link off loads."
+   }
+  },
+  "VocalLINK": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VocalLINK-v1.0.5",
+    "version": "1.0.5",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VocalLINK-v1.0.5",
+    "version": "1.0.5",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "VocalSTRIP": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VocalSTRIP-v1.10.1",
+    "version": "1.10.1",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VocalSTRIP-v1.10.1",
+    "version": "1.10.1",
+    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  }
+ }
+}

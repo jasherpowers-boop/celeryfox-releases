@@ -1,13 +1,14 @@
 name: Update download links
 
-# Keeps the "Latest download" links in README.md on each plugin's newest release.
+# Keeps the "Latest download" links in README.md on each plugin's newest release, and versions.json, the list
+# of newest versions that the plugins read to show their update dot.
 # Runs by itself whenever a plugin release is published here (or removed), and when README.md changes.
 on:
   release:
     types: [published, edited, deleted, unpublished]
   push:
     branches: [main]
-    paths: [README.md, .github/update_links.py, .github/workflows/update-links.yml]
+    paths: [README.md, versions.json, .github/update_links.py, .github/make_versions.py, .github/workflows/update-links.yml]
   workflow_dispatch:
 
 permissions:
@@ -23,7 +24,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Update README.md
+      - name: Update README.md and versions.json
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -34,8 +35,12 @@ jobs:
             gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
               --jq '.[] | [.tag_name, .draft, .prerelease] | @tsv' > "$RUNNER_TEMP/releases.tsv"
             python3 .github/update_links.py < "$RUNNER_TEMP/releases.tsv"
-            if git diff --quiet; then exit 0; fi
-            git commit -am "Point the download links at the newest releases"
+            gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+              --jq '.[] | {tag: .tag_name, draft, prerelease, url: .html_url, body, files: [.assets[].name]}' > "$RUNNER_TEMP/releases.jsonl"
+            python3 .github/make_versions.py < "$RUNNER_TEMP/releases.jsonl"
+            git add README.md versions.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Point the download links at the newest releases"
             if git push origin HEAD:main; then exit 0; fi
             git fetch origin main && git reset --hard origin/main   # someone else pushed first: start again
           done
