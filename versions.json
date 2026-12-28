@@ -111,14 +111,14 @@
   },
   "MultiSTRIP": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v3.9.1",
-    "version": "3.9.1",
-    "whatsNew": "Now also for Mac: one signed installer with the rack and all 30 module plugins, as Audio Units (Logic Pro, GarageBand) and VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v4.0.0",
+    "version": "4.0.0",
+    "whatsNew": "The compressors, EQs, tape echoes, digital delay and plate reverb are rebuilt as the classic units' own circuits, from their schematics and manuals where they're published, with the real saturation of their tubes, transistors and transformers. Two new tube compressors, The Kid and VMU, in the rack and as their own plugins (32 in all). The Windows download is much smaller, because the plugins now share one set of panel images, and a dot on the fox logo tells you when an update is out. Songs that use these modules will sound a little different."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v3.9.1",
-    "version": "3.9.1",
-    "whatsNew": "Now also for Mac: one signed installer with the rack and all 30 module plugins, as Audio Units (Logic Pro, GarageBand) and VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v4.0.0",
+    "version": "4.0.0",
+    "whatsNew": "The compressors, EQs, tape echoes, digital delay and plate reverb are rebuilt as the classic units' own circuits, from their schematics and manuals where they're published, with the real saturation of their tubes, transistors and transformers. Two new tube compressors, The Kid and VMU, in the rack and as their own plugins (32 in all). The Windows download is much smaller, because the plugins now share one set of panel images, and a dot on the fox logo tells you when an update is out. Songs that use these modules will sound a little different."
    }
   },
   "SmoothCLIP": {
