@@ -15,14 +15,14 @@
   },
   "BandCOMP": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v1.10.0",
-    "version": "1.10.0",
-    "whatsNew": "The plugin now tells you when a sidechain isn't doing anything: EXT SC pulses when a kick (or any track) arrives while the button is off, and a note appears when EXT SC is on but your DAW has nothing routed or nothing is coming in. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.0.0",
+    "version": "2.0.0",
+    "whatsNew": "Every analog compressor type is rebuilt from the original unit's schematic or manual: each band now runs the unit's own gain cell, detector and timing parts, so attack, release and knee behave like the real circuit. Four new types join (British Channel, Classic, Danish Comp and VCA), which makes fourteen per band. The types no longer add colour of their own, so all saturation now comes from each band's Saturation section. The factory presets are re-tuned and there are three new ones. The fox logo now shows a dot when a newer version is out. Songs that use the analog types will sound a little different, so check their Threshold."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v1.10.0",
-    "version": "1.10.0",
-    "whatsNew": "The plugin now tells you when a sidechain isn't doing anything: EXT SC pulses when a kick (or any track) arrives while the button is off, and a note appears when EXT SC is on but your DAW has nothing routed or nothing is coming in. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.0.0",
+    "version": "2.0.0",
+    "whatsNew": "Every analog compressor type is rebuilt from the original unit's schematic or manual: each band now runs the unit's own gain cell, detector and timing parts, so attack, release and knee behave like the real circuit. Four new types join (British Channel, Classic, Danish Comp and VCA), which makes fourteen per band. The types no longer add colour of their own, so all saturation now comes from each band's Saturation section. The factory presets are re-tuned and there are three new ones. The fox logo now shows a dot when a newer version is out. Songs that use the analog types will sound a little different, so check their Threshold."
    }
   },
   "CFEQ": {
