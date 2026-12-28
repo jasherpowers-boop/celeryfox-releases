@@ -170,21 +170,39 @@
    }
   },
   "VintageEQSuite": {
-   "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VintageEQSuite-v1.2.0",
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VintageEQSuite-v1.3.0",
     "plugins": {
-     "BodyEQ": "1.0.2",
-     "ColossusEQ": "1.0.1",
-     "CurveFOX": "1.0.2",
-     "JapaneseEQ": "1.0.1",
-     "MassterEQ": "1.0.0",
-     "PassiveTUBE": "1.0.1",
-     "ScarletFOX": "1.0.1",
-     "SwissEQ": "1.0.1",
-     "XformEQ": "1.0.1"
+     "BodyEQ": "1.0.3",
+     "ColossusEQ": "1.0.2",
+     "CurveFOX": "1.0.3",
+     "JapaneseEQ": "1.0.2",
+     "MassterEQ": "1.0.1",
+     "PassiveTUBE": "1.0.2",
+     "SMTekEQ": "1.0.2",
+     "ScarletFOX": "1.0.2",
+     "SwissEQ": "1.0.2",
+     "XformEQ": "1.0.2"
     },
-    "version": "1.2.0",
-    "whatsNew": "Two new EQs, free for suite owners: MassterEQ, a passive tube EQ with a mixing and a mastering unit in one plugin, and ColossusEQ, a very clean modular mastering EQ. CurveFOX and BodyEQ now always keep the left and right settings apart when a session saved with Link off loads."
+    "version": "1.3.0",
+    "whatsNew": "A tenth EQ, free for suite owners: SMTekEQ, a two-channel mastering EQ with three sweepable bells, continuous Q and two sweepable shelves, simulated from the circuit. The whole suite is now also for Mac: one signed installer with Audio Units (Logic Pro, GarageBand) and VST3s, for Apple chips and Intel Macs with macOS 11 or later."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VintageEQSuite-v1.3.0",
+    "plugins": {
+     "BodyEQ": "1.0.3",
+     "ColossusEQ": "1.0.2",
+     "CurveFOX": "1.0.3",
+     "JapaneseEQ": "1.0.2",
+     "MassterEQ": "1.0.1",
+     "PassiveTUBE": "1.0.2",
+     "SMTekEQ": "1.0.2",
+     "ScarletFOX": "1.0.2",
+     "SwissEQ": "1.0.2",
+     "XformEQ": "1.0.2"
+    },
+    "version": "1.3.0",
+    "whatsNew": "A tenth EQ, free for suite owners: SMTekEQ, a two-channel mastering EQ with three sweepable bells, continuous Q and two sweepable shelves, simulated from the circuit. The whole suite is now also for Mac: one signed installer with Audio Units (Logic Pro, GarageBand) and VST3s, for Apple chips and Intel Macs with macOS 11 or later."
    }
   },
   "VocalLINK": {
