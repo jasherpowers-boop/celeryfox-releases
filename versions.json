@@ -121,6 +121,18 @@
     "whatsNew": "The compressors, EQs, tape echoes, digital delay and plate reverb are rebuilt as the classic units' own circuits, from their schematics and manuals where they're published, with the real saturation of their tubes, transistors and transformers. Two new tube compressors, The Kid and VMU, in the rack and as their own plugins (32 in all). The Windows download is much smaller, because the plugins now share one set of panel images, and a dot on the fox logo tells you when an update is out. Songs that use these modules will sound a little different."
    }
   },
+  "ScopeFOX": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ScopeFOX-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "First version of ScopeFOX: loudness (momentary, short term, integrated, range, true peak, PLR, PSR) with an editable target, loudness history, spectrum with up to three curves, average, peak hold and a reference track on the sidechain, spectrogram, polar and Lissajous scope with correlation in three bands, peak/RMS and K-system levels, VU and PPM needles and a scrolling waveform, in panels you can split, swap, resize and save as presets."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ScopeFOX-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "First version of ScopeFOX: loudness (momentary, short term, integrated, range, true peak, PLR, PSR) with an editable target, loudness history, spectrum with up to three curves, average, peak hold and a reference track on the sidechain, spectrogram, polar and Lissajous scope with correlation in three bands, peak/RMS and K-system levels, VU and PPM needles and a scrolling waveform, in panels you can split, swap, resize and save as presets."
+   }
+  },
   "SmoothCLIP": {
    "mac": {
     "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/SmoothCLIP-v2.1.0",
