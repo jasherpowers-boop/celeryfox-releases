@@ -24,6 +24,7 @@ below has one.
 | MatchPHASE | One-click phase alignment for multi-mic recordings such as kick in/out, snare top/bottom or bass DI and amp. Finds the delay, polarity and phase rotation against a sidechain, overall or in three bands | [v1.4.5](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MatchPHASE-v1.4.5) | [Gumroad](https://celeryfox.gumroad.com/l/matchphase) |
 | MultiCOMP | Ten compressors in one: a clean modern one plus nine modelled on classic analog units (FET, Opto, Vari-Mu, VCA Bus and more). With saturation, Auto Gain, sidechain, parallel mix and 30 factory presets | [v2.0.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiCOMP-v2.0.0) | [Gumroad](https://celeryfox.gumroad.com/l/multicomp) |
 | MultiSTRIP | Build-your-own channel strip. Drag up to eight modules into any order, from 30 analog-modelled consoles, EQs, compressors, echoes and reverbs plus rack-only tools. All 30 also install as their own plugins, on the same license | [v4.0.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v4.0.0) | [Gumroad](https://celeryfox.gumroad.com/l/multistrip) |
+| ScopeFOX | Free metering in one window you arrange yourself: loudness (LUFS) against your own target, spectrum with a reference track, stereo and phase, spectrogram, waveform and VU needles. It only listens, so your sound stays untouched | [v1.0.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ScopeFOX-v1.0.0) | [Gumroad (free)](https://celeryfox.gumroad.com/l/scopefox) |
 | SmoothCLIP | Hard and soft clipper for louder drums, busses and mixes without a limiter's pumping. A live graph shows the clip curve and every peak it shaves off over the last 3 seconds, and the output never goes over the ceiling you set | [v2.1.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/SmoothCLIP-v2.1.0) | [Gumroad](https://celeryfox.gumroad.com/l/smoothclip) |
 | TapeFOX | Five switchable tape machines in one: warm broadcast, gritty semi-pro, tight two-inch multitrack, very clean mastering, and KIT-4, a lo-fi cassette machine that reacts to what you play and never repeats. Wow and flutter, hiss, vinyl crackle, tape stop and Auto Gain | [v1.1.1](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.1.1) | [Gumroad](https://celeryfox.gumroad.com/l/tapefox) |
 | ToneFOX | Guitar and bass amp suite: gate, four re-orderable pedals, six amps, and speaker cabinets with two mics (or your own IR). Bass rig with DI blend, plus graphic EQ, doubler, chorus, delay, reverb and tuner | [v1.0.3](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ToneFOX-v1.0.3) | [Gumroad](https://celeryfox.gumroad.com/l/tonefox) |
@@ -62,6 +63,8 @@ To update, run the newer installer. To uninstall, move the plugin's files from `
 
 Every plugin runs fully featured for 20 days. To keep using it, buy a license on Gumroad and enter the
 key from your receipt: click the fox logo at the top left of the plugin, then **Activate**.
+
+ScopeFOX is free: its key costs nothing (enter 0 as the price on Gumroad).
 
 ## Updates
 
