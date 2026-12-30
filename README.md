@@ -30,6 +30,7 @@ below has one.
 | TapeFOX | Five switchable tape machines in one: warm broadcast, gritty semi-pro, tight two-inch multitrack, very clean mastering, and KIT-4, a lo-fi cassette machine that reacts to what you play and never repeats. Wow and flutter, hiss, vinyl crackle, tape stop and Auto Gain | [v1.1.1](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.1.1) | [Gumroad](https://celeryfox.gumroad.com/l/tapefox) |
 | ToneFOX | Guitar and bass amp suite: gate, four re-orderable pedals, six amps, and speaker cabinets with two mics (or your own IR). Bass rig with DI blend, plus graphic EQ, doubler, chorus, delay, reverb and tuner | [v1.0.3](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ToneFOX-v1.0.3) | [Gumroad](https://celeryfox.gumroad.com/l/tonefox) |
 | TransLIMIT | Transparent true-peak mastering limiter that gets loud without audible pumping. Three styles, SmoothCLIP clipper built in, bass control, full LUFS metering with a loudness target, and dither | [v1.7.2](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v1.7.2) | [Gumroad](https://celeryfox.gumroad.com/l/translimit) |
+| TuneFOX | Free tuner for guitar and bass: one big note, a very exact reading and which way to turn the peg. 35 tunings or your own, a reading for every string, needle and strobe views, and a Mute that only works while the window is open | [v1.0.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TuneFOX-v1.0.0) | [Gumroad (free)](https://celeryfox.gumroad.com/l/tunefox) |
 | Vintage EQ Suite | Ten hardware-style vintage EQs, from passive tube to console and mastering designs, each its own plugin: PassiveTUBE, CurveFOX, XformEQ, SwissEQ, JapaneseEQ, ScarletFOX, BodyEQ, MassterEQ, ColossusEQ and SMTekEQ. One installer, one license key, and new EQs added to the suite are free for owners | [v1.3.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VintageEQSuite-v1.3.0) | [Gumroad](https://celeryfox.gumroad.com/l/vintageeqsuite) |
 | VocalLINK | Makes the band step back for the lead vocal by itself. Put one copy on the vocal and one on each music bus: they link without sidechain routing, and three knobs on the vocal copy control it all | [v1.0.5](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VocalLINK-v1.0.5) | [Gumroad](https://celeryfox.gumroad.com/l/vocallink) |
 | VocalSTRIP | Complete vocal chain in one window: seven switchable consoles, a gate that knows a voice from bleed, two dynamic EQs, two compressors, adaptive de-esser, delay, reverb and clipper. Drag the modules into any order | [v1.10.1](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VocalSTRIP-v1.10.1) | [Gumroad](https://celeryfox.gumroad.com/l/vocalstrip) |
@@ -65,7 +66,7 @@ To update, run the newer installer. To uninstall, move the plugin's files from `
 Every plugin runs fully featured for 20 days. To keep using it, buy a license on Gumroad and enter the
 key from your receipt: click the fox logo at the top left of the plugin, then **Activate**.
 
-ListFOX and ScopeFOX are free: their keys cost nothing (enter 0 as the price on Gumroad).
+ListFOX, ScopeFOX and TuneFOX are free: their keys cost nothing (enter 0 as the price on Gumroad).
 
 ## Updates
 
