@@ -51,14 +51,14 @@
   },
   "FULLnessEQ": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FULLnessEQ-v1.9.1",
-    "version": "1.9.1",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FULLnessEQ-v1.10.0",
+    "version": "1.10.0",
+    "whatsNew": "Width with Safe on is now the transparent widener from TransLIMIT: over 100% each part of the spectrum is widened only as far as it stays in phase, the lows stay where they are and the mono sum never changes. A SIDES readout shows how much wider it really gets. The fox logo now shows a dot when a newer version is out. Sessions with Width over 100% and Safe on will sound less wide than before; Safe off gives the plain width of earlier versions. Width adds 11 ms of latency while it is switched on, reported to the DAW, and none while it is off."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FULLnessEQ-v1.9.1",
-    "version": "1.9.1",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FULLnessEQ-v1.10.0",
+    "version": "1.10.0",
+    "whatsNew": "Width with Safe on is now the transparent widener from TransLIMIT: over 100% each part of the spectrum is widened only as far as it stays in phase, the lows stay where they are and the mono sum never changes. A SIDES readout shows how much wider it really gets. The fox logo now shows a dot when a newer version is out. Sessions with Width over 100% and Safe on will sound less wide than before; Safe off gives the plain width of earlier versions. Width adds 11 ms of latency while it is switched on, reported to the DAW, and none while it is off."
    }
   },
   "FreqSPACE": {
