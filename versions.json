@@ -123,14 +123,14 @@
   },
   "MultiSTRIP": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v4.0.0",
-    "version": "4.0.0",
-    "whatsNew": "The compressors, EQs, tape echoes, digital delay and plate reverb are rebuilt as the classic units' own circuits, from their schematics and manuals where they're published, with the real saturation of their tubes, transistors and transformers. Two new tube compressors, The Kid and VMU, in the rack and as their own plugins (32 in all). The Windows download is much smaller, because the plugins now share one set of panel images, and a dot on the fox logo tells you when an update is out. Songs that use these modules will sound a little different."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v4.0.1",
+    "version": "4.0.1",
+    "whatsNew": "Fixes the British Channel Comp, in the rack and as its own plugin: if audio played while Ratio was at 1:1, it stopped compressing and stayed that way after you turned Ratio up. Turning Ratio up quickly also no longer dips the sound to silence for a moment. Everything else, including your saved sessions, stays the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v4.0.0",
-    "version": "4.0.0",
-    "whatsNew": "The compressors, EQs, tape echoes, digital delay and plate reverb are rebuilt as the classic units' own circuits, from their schematics and manuals where they're published, with the real saturation of their tubes, transistors and transformers. Two new tube compressors, The Kid and VMU, in the rack and as their own plugins (32 in all). The Windows download is much smaller, because the plugins now share one set of panel images, and a dot on the fox logo tells you when an update is out. Songs that use these modules will sound a little different."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v4.0.1",
+    "version": "4.0.1",
+    "whatsNew": "Fixes the British Channel Comp, in the rack and as its own plugin: if audio played while Ratio was at 1:1, it stopped compressing and stayed that way after you turned Ratio up. Turning Ratio up quickly also no longer dips the sound to silence for a moment. Everything else, including your saved sessions, stays the same."
    }
   },
   "RefFOX": {
