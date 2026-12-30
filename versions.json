@@ -207,14 +207,14 @@
   },
   "TransLIMIT": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v1.7.2",
-    "version": "1.7.2",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v2.0.0",
+    "version": "2.0.0",
+    "whatsNew": "New Width knob, from mono (0%) to 200%. It only ever changes the sides, so the mono sum stays exactly the same, and each part of the spectrum is widened only as far as it stays in phase, with no delays, no phase shift and the lows left in place. At 100% the sound is untouched. The window now follows the signal from left to right, and the fox logo shows a dot when a newer version is out. Latency is 1160 samples at 2x (was 648), reported to the DAW."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v1.7.2",
-    "version": "1.7.2",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v2.0.0",
+    "version": "2.0.0",
+    "whatsNew": "New Width knob, from mono (0%) to 200%. It only ever changes the sides, so the mono sum stays exactly the same, and each part of the spectrum is widened only as far as it stays in phase, with no delays, no phase shift and the lows left in place. At 100% the sound is untouched. The window now follows the signal from left to right, and the fox logo shows a dot when a newer version is out. Latency is 1160 samples at 2x (was 648), reported to the DAW."
    }
   },
   "TuneFOX": {
