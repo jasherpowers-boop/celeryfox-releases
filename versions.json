@@ -73,6 +73,18 @@
     "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
    }
   },
+  "ListFOX": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ListFOX-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "First version of ListFOX: a to-do list and a notes page that are saved inside your song, with to-dos that remember their place in the song and light up when playback gets there, colored marks, drag to reorder, paste a whole list at once, undo, checklists as presets, and copy or save as text."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ListFOX-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "First version of ListFOX: a to-do list and a notes page that are saved inside your song, with to-dos that remember their place in the song and light up when playback gets there, colored marks, drag to reorder, paste a whole list at once, undo, checklists as presets, and copy or save as text."
+   }
+  },
   "LushSPACE": {
    "mac": {
     "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/LushSPACE-v1.2.2",
@@ -179,6 +191,18 @@
     "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v1.7.2",
     "version": "1.7.2",
     "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+   }
+  },
+  "TuneFOX": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TuneFOX-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "First version of TuneFOX: a big, clear and very exact tuner for guitar and bass with 35 tunings (or your own), a reading for every string, needle and strobe views, any reference pitch from 400 to 480 Hz, and a Mute that only works while the window is open."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TuneFOX-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "First version of TuneFOX: a big, clear and very exact tuner for guitar and bass with 35 tunings (or your own), a reading for every string, needle and strobe views, any reference pitch from 400 to 480 Hz, and a Mute that only works while the window is open."
    }
   },
   "VintageEQSuite": {
