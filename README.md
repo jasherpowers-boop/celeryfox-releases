@@ -20,6 +20,7 @@ below has one.
 | CleanGATE | Noise gate that tells your drum or vocal from the bleed by how it sounds, not only how loud it is. Modes for kick, snare, toms and vocals, cymbals faded out from under a ringing drum, plus lookahead, sidechain and Duck | [v1.5.2](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CleanGATE-v1.5.2) | [Gumroad](https://celeryfox.gumroad.com/l/cleangate) |
 | FreqSPACE | Sidechain ducking by frequency. Makes room for a vocal, kick or lead by turning the other track down only in the frequencies the lead is using, and only while it plays | [v1.0.4](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FreqSPACE-v1.0.4) | [Gumroad](https://celeryfox.gumroad.com/l/freqspace) |
 | FULLness EQ | 6-band EQ for mixing and mastering where every band can work on the whole sound or just its attacks, its sustain, the Mid or the Side. Adds dynamic EQ on each band, pink-noise matching, four saturation types, and stereo width up to 400% with one-knob Mono Bass | [v1.9.1](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FULLnessEQ-v1.9.1) | [Gumroad](https://celeryfox.gumroad.com/l/fullnesseq) |
+| ListFOX | Free to-do list and notepad saved inside your song, so your mix notes are there whenever you open it. Pin a to-do to a spot in the song and it lights up when playback gets there, or start every mix from a saved checklist. Your sound stays untouched | [v1.0.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ListFOX-v1.0.0) | [Gumroad (free)](https://celeryfox.gumroad.com/l/listfox) |
 | LushSPACE | Delay and reverb in one. Two sides, parallel or serial, with three delay characters and six reverbs. Built-in FreqSPACE unmasking keeps the dry sound clear in front of the effects | [v1.2.2](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/LushSPACE-v1.2.2) | [Gumroad](https://celeryfox.gumroad.com/l/lushspace) |
 | MatchPHASE | One-click phase alignment for multi-mic recordings such as kick in/out, snare top/bottom or bass DI and amp. Finds the delay, polarity and phase rotation against a sidechain, overall or in three bands | [v1.4.5](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MatchPHASE-v1.4.5) | [Gumroad](https://celeryfox.gumroad.com/l/matchphase) |
 | MultiCOMP | Ten compressors in one: a clean modern one plus nine modelled on classic analog units (FET, Opto, Vari-Mu, VCA Bus and more). With saturation, Auto Gain, sidechain, parallel mix and 30 factory presets | [v2.0.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiCOMP-v2.0.0) | [Gumroad](https://celeryfox.gumroad.com/l/multicomp) |
@@ -64,7 +65,7 @@ To update, run the newer installer. To uninstall, move the plugin's files from `
 Every plugin runs fully featured for 20 days. To keep using it, buy a license on Gumroad and enter the
 key from your receipt: click the fox logo at the top left of the plugin, then **Activate**.
 
-ScopeFOX is free: its key costs nothing (enter 0 as the price on Gumroad).
+ListFOX and ScopeFOX are free: their keys cost nothing (enter 0 as the price on Gumroad).
 
 ## Updates
 
