@@ -145,6 +145,18 @@
     "whatsNew": "First version of RefFOX: up to eight reference songs in one small window, one click to flip between them and your mix at matched loudness, loops, a marker, or songs in step with your DAW, and exports that always contain your mix."
    }
   },
+  "RustFOX": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RustFOX-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "first release: 29 saturation types worked out from real circuits, four ways to split the sound, up to three types in a row, movement without the maze, and 44 factory presets."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RustFOX-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "first release: 29 saturation types worked out from real circuits, four ways to split the sound, up to three types in a row, movement without the maze, and 44 factory presets."
+   }
+  },
   "ScopeFOX": {
    "mac": {
     "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ScopeFOX-v1.0.0",
