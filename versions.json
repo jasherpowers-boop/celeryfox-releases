@@ -133,6 +133,18 @@
     "whatsNew": "The compressors, EQs, tape echoes, digital delay and plate reverb are rebuilt as the classic units' own circuits, from their schematics and manuals where they're published, with the real saturation of their tubes, transistors and transformers. Two new tube compressors, The Kid and VMU, in the rack and as their own plugins (32 in all). The Windows download is much smaller, because the plugins now share one set of panel images, and a dot on the fox logo tells you when an update is out. Songs that use these modules will sound a little different."
    }
   },
+  "RefFOX": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RefFOX-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "First version of RefFOX: up to eight reference songs in one small window, one click to flip between them and your mix at matched loudness, loops, a marker, or songs in step with your DAW, and exports that always contain your mix."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RefFOX-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "First version of RefFOX: up to eight reference songs in one small window, one click to flip between them and your mix at matched loudness, loops, a marker, or songs in step with your DAW, and exports that always contain your mix."
+   }
+  },
   "ScopeFOX": {
    "mac": {
     "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ScopeFOX-v1.0.0",
