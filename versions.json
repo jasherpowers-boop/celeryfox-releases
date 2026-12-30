@@ -27,14 +27,14 @@
   },
   "CFEQ": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CFEQ-v1.3.1",
-    "version": "1.3.1",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CFEQ-v1.4.0",
+    "version": "1.4.0",
+    "whatsNew": "Right-click a dot and choose Split: a Side band gets a Mid band at the same frequency (and the other way round, or Left and Right), and a Stereo band splits into Mid and Side. The fox logo now shows a dot when a newer version is out."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CFEQ-v1.3.1",
-    "version": "1.3.1",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CFEQ-v1.4.0",
+    "version": "1.4.0",
+    "whatsNew": "Right-click a dot and choose Split: a Side band gets a Mid band at the same frequency (and the other way round, or Left and Right), and a Stereo band splits into Mid and Side. The fox logo now shows a dot when a newer version is out."
    }
   },
   "CleanGATE": {
