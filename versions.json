@@ -15,14 +15,14 @@
   },
   "BandCOMP": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.0.1",
-    "version": "2.0.1",
-    "whatsNew": "Fixes the British Channel type: if audio played while a band's Ratio was at 1:1, that band stopped compressing and stayed that way after you turned Ratio up. Turning Ratio up quickly also no longer dips the band to silence for a moment. Everything else, including your saved sessions, stays the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.1.0",
+    "version": "2.1.0",
+    "whatsNew": "The Smooth Diode type is rebuilt part by part from the original unit's circuit diagram. Its detector now follows only one half of the wave, as the real one does, so the front of a hit gets through and drums and vocals sound punchier. A1 and A2 let go sooner after a loud part. The factory presets that use it are matched to it. Every other type sounds the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.0.1",
-    "version": "2.0.1",
-    "whatsNew": "Fixes the British Channel type: if audio played while a band's Ratio was at 1:1, that band stopped compressing and stayed that way after you turned Ratio up. Turning Ratio up quickly also no longer dips the band to silence for a moment. Everything else, including your saved sessions, stays the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.1.0",
+    "version": "2.1.0",
+    "whatsNew": "The Smooth Diode type is rebuilt part by part from the original unit's circuit diagram. Its detector now follows only one half of the wave, as the real one does, so the front of a hit gets through and drums and vocals sound punchier. A1 and A2 let go sooner after a loud part. The factory presets that use it are matched to it. Every other type sounds the same."
    }
   },
   "CFEQ": {
