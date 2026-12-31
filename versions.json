@@ -123,14 +123,14 @@
   },
   "MultiSTRIP": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v5.0.0",
-    "version": "5.0.0",
-    "whatsNew": "60 factory presets for genres, instruments, vocals, mixing, mastering and tricks, each with its own macros: big knobs like Distortion, Punch or Air that move several controls at once, and that you can also make, name and set up yourself and save in your own presets. The rack now holds up to 12 modules, the module list folds away, the hardware modules get a Drive Cut that keeps the lows out of the saturation, and MultiSTRIP and all 32 module plugins have a new burnt orange look with seventies stripes. Your saved sessions and presets sound the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v5.1.0",
+    "version": "5.1.0",
+    "whatsNew": "The Smooth Diode compressor, in the rack and as its own plugin, is rebuilt part by part from the original unit's circuit diagram. Its detector now follows only one half of the wave, as the real one does, so the front of a hit gets through and drums and vocals sound punchier. A1 and A2 let go sooner after a loud part. The 70's British EQ's low shelf now sits at the frequency printed on its knob (it was about two octaves too low, so it did too little), and its high shelf is firmer. The seven factory presets that use either of them are set up again. Every other module sounds the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v5.0.0",
-    "version": "5.0.0",
-    "whatsNew": "60 factory presets for genres, instruments, vocals, mixing, mastering and tricks, each with its own macros: big knobs like Distortion, Punch or Air that move several controls at once, and that you can also make, name and set up yourself and save in your own presets. The rack now holds up to 12 modules, the module list folds away, the hardware modules get a Drive Cut that keeps the lows out of the saturation, and MultiSTRIP and all 32 module plugins have a new burnt orange look with seventies stripes. Your saved sessions and presets sound the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v5.1.0",
+    "version": "5.1.0",
+    "whatsNew": "The Smooth Diode compressor, in the rack and as its own plugin, is rebuilt part by part from the original unit's circuit diagram. Its detector now follows only one half of the wave, as the real one does, so the front of a hit gets through and drums and vocals sound punchier. A1 and A2 let go sooner after a loud part. The 70's British EQ's low shelf now sits at the frequency printed on its knob (it was about two octaves too low, so it did too little), and its high shelf is firmer. The seven factory presets that use either of them are set up again. Every other module sounds the same."
    }
   },
   "RefFOX": {
