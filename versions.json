@@ -207,14 +207,14 @@
   },
   "TransLIMIT": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v2.0.0",
-    "version": "2.0.0",
-    "whatsNew": "New Width knob, from mono (0%) to 200%. It only ever changes the sides, so the mono sum stays exactly the same, and each part of the spectrum is widened only as far as it stays in phase, with no delays, no phase shift and the lows left in place. At 100% the sound is untouched. The window now follows the signal from left to right, and the fox logo shows a dot when a newer version is out. Latency is 1160 samples at 2x (was 648), reported to the DAW."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v2.0.1",
+    "version": "2.0.1",
+    "whatsNew": "Fixes a rare fault: one broken audio sample from another plugin (a value that isn't a number) could leave TransLIMIT stuck at the ceiling until you loaded it again. Such samples now pass like silence. Your DAW's own bypass now keeps TransLIMIT's sound exactly in time with the other tracks, and switches without a click or old sound. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v2.0.0",
-    "version": "2.0.0",
-    "whatsNew": "New Width knob, from mono (0%) to 200%. It only ever changes the sides, so the mono sum stays exactly the same, and each part of the spectrum is widened only as far as it stays in phase, with no delays, no phase shift and the lows left in place. At 100% the sound is untouched. The window now follows the signal from left to right, and the fox logo shows a dot when a newer version is out. Latency is 1160 samples at 2x (was 648), reported to the DAW."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v2.0.1",
+    "version": "2.0.1",
+    "whatsNew": "Fixes a rare fault: one broken audio sample from another plugin (a value that isn't a number) could leave TransLIMIT stuck at the ceiling until you loaded it again. Such samples now pass like silence. Your DAW's own bypass now keeps TransLIMIT's sound exactly in time with the other tracks, and switches without a click or old sound. The sound and your saved sessions stay the same."
    }
   },
   "TuneFOX": {
