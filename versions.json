@@ -171,14 +171,14 @@
   },
   "SmoothCLIP": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/SmoothCLIP-v2.1.0",
-    "version": "2.1.0",
-    "whatsNew": "The Input knob now also turns down, to -12 dB, so you can bring a hot track into the clipper without a separate gain plugin. 0 dB is at 12 o'clock and is still the default. If you automated Input in an older project, check that automation, because the knob's range changed."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/SmoothCLIP-v2.2.0",
+    "version": "2.2.0",
+    "whatsNew": "New Softness knob for Soft mode: choose how far below the Clip Point the curve starts to bend, from 0 to 12 dB. Lower keeps light clipping cleaner, higher is rounder when you push it, and the default of 6 dB is the curve Soft always had. Soft peaks are also no longer bent a second time at the Ceiling when the Clip Point already holds them under it, so with everything at 0 they now reach 0.0 dBFS instead of -0.2. The fox logo now shows a dot when a newer version is out."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/SmoothCLIP-v2.1.0",
-    "version": "2.1.0",
-    "whatsNew": "The Input knob now also turns down, to -12 dB, so you can bring a hot track into the clipper without a separate gain plugin. 0 dB is at 12 o'clock and is still the default. If you automated Input in an older project, check that automation, because the knob's range changed."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/SmoothCLIP-v2.2.0",
+    "version": "2.2.0",
+    "whatsNew": "New Softness knob for Soft mode: choose how far below the Clip Point the curve starts to bend, from 0 to 12 dB. Lower keeps light clipping cleaner, higher is rounder when you push it, and the default of 6 dB is the curve Soft always had. Soft peaks are also no longer bent a second time at the Ceiling when the Clip Point already holds them under it, so with everything at 0 they now reach 0.0 dBFS instead of -0.2. The fox logo now shows a dot when a newer version is out."
    }
   },
   "TapeFOX": {
