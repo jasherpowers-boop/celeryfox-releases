@@ -15,14 +15,14 @@
   },
   "BandCOMP": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.1.0",
-    "version": "2.1.0",
-    "whatsNew": "The Smooth Diode type is rebuilt part by part from the original unit's circuit diagram. Its detector now follows only one half of the wave, as the real one does, so the front of a hit gets through and drums and vocals sound punchier. A1 and A2 let go sooner after a loud part. The factory presets that use it are matched to it. Every other type sounds the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.1.1",
+    "version": "2.1.1",
+    "whatsNew": "Fixes a rare silence: if another plugin on the track sent one broken audio sample, BandCOMP went silent until you loaded it again. Such samples now pass like silence and the sound carries on. Your DAW's own bypass now keeps BandCOMP's sound exactly in time with the other tracks, and switches without a click or old sound. Changing a band's saturation type while audio plays no longer clicks, and the LOW, MID and HIGH labels no longer sit on the 0 dB line. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.1.0",
-    "version": "2.1.0",
-    "whatsNew": "The Smooth Diode type is rebuilt part by part from the original unit's circuit diagram. Its detector now follows only one half of the wave, as the real one does, so the front of a hit gets through and drums and vocals sound punchier. A1 and A2 let go sooner after a loud part. The factory presets that use it are matched to it. Every other type sounds the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.1.1",
+    "version": "2.1.1",
+    "whatsNew": "Fixes a rare silence: if another plugin on the track sent one broken audio sample, BandCOMP went silent until you loaded it again. Such samples now pass like silence and the sound carries on. Your DAW's own bypass now keeps BandCOMP's sound exactly in time with the other tracks, and switches without a click or old sound. Changing a band's saturation type while audio plays no longer clicks, and the LOW, MID and HIGH labels no longer sit on the 0 dB line. The sound and your saved sessions stay the same."
    }
   },
   "CFEQ": {
@@ -87,14 +87,14 @@
   },
   "LushSPACE": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/LushSPACE-v1.2.2",
-    "version": "1.2.2",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/LushSPACE-v1.2.3",
+    "version": "1.2.3",
+    "whatsNew": "Fixes a rare silence: if another plugin on the track sent one broken audio sample, LushSPACE went silent until you loaded it again. Such samples now pass like silence and the sound carries on. Turning a side on or off, changing its type or the routing no longer clicks, and no old echo comes out when you switch it back on in your DAW. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/LushSPACE-v1.2.2",
-    "version": "1.2.2",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/LushSPACE-v1.2.3",
+    "version": "1.2.3",
+    "whatsNew": "Fixes a rare silence: if another plugin on the track sent one broken audio sample, LushSPACE went silent until you loaded it again. Such samples now pass like silence and the sound carries on. Turning a side on or off, changing its type or the routing no longer clicks, and no old echo comes out when you switch it back on in your DAW. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
    }
   },
   "MatchPHASE": {
