@@ -39,14 +39,14 @@
   },
   "CleanGATE": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CleanGATE-v1.5.2",
-    "version": "1.5.2",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CleanGATE-v1.5.3",
+    "version": "1.5.3",
+    "whatsNew": "Your DAW's own bypass now keeps CleanGATE's sound exactly in time with the other tracks, and switches without a click or old sound. SC Listen now plays exactly in time too. Broken audio samples from other plugins (values that aren't numbers) now pass like silence. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CleanGATE-v1.5.2",
-    "version": "1.5.2",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CleanGATE-v1.5.3",
+    "version": "1.5.3",
+    "whatsNew": "Your DAW's own bypass now keeps CleanGATE's sound exactly in time with the other tracks, and switches without a click or old sound. SC Listen now plays exactly in time too. Broken audio samples from other plugins (values that aren't numbers) now pass like silence. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
    }
   },
   "FULLnessEQ": {
@@ -63,14 +63,14 @@
   },
   "FreqSPACE": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FreqSPACE-v1.0.4",
-    "version": "1.0.4",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FreqSPACE-v1.0.5",
+    "version": "1.0.5",
+    "whatsNew": "Output and Mix no longer click when they jump (automation, presets), and the readout in the graph no longer sits under the Low handle. Switching FreqSPACE back on in your DAW no longer lets a moment of old sound out. Broken audio samples from other plugins (values that aren't numbers) now pass like silence. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FreqSPACE-v1.0.4",
-    "version": "1.0.4",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FreqSPACE-v1.0.5",
+    "version": "1.0.5",
+    "whatsNew": "Output and Mix no longer click when they jump (automation, presets), and the readout in the graph no longer sits under the Low handle. Switching FreqSPACE back on in your DAW no longer lets a moment of old sound out. Broken audio samples from other plugins (values that aren't numbers) now pass like silence. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
    }
   },
   "ListFOX": {
