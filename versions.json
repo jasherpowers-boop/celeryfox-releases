@@ -123,14 +123,14 @@
   },
   "MultiSTRIP": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v4.0.1",
-    "version": "4.0.1",
-    "whatsNew": "Fixes the British Channel Comp, in the rack and as its own plugin: if audio played while Ratio was at 1:1, it stopped compressing and stayed that way after you turned Ratio up. Turning Ratio up quickly also no longer dips the sound to silence for a moment. Everything else, including your saved sessions, stays the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v5.0.0",
+    "version": "5.0.0",
+    "whatsNew": "60 factory presets for genres, instruments, vocals, mixing, mastering and tricks, each with its own macros: big knobs like Distortion, Punch or Air that move several controls at once, and that you can also make, name and set up yourself and save in your own presets. The rack now holds up to 12 modules, the module list folds away, the hardware modules get a Drive Cut that keeps the lows out of the saturation, and MultiSTRIP and all 32 module plugins have a new burnt orange look with seventies stripes. Your saved sessions and presets sound the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v4.0.1",
-    "version": "4.0.1",
-    "whatsNew": "Fixes the British Channel Comp, in the rack and as its own plugin: if audio played while Ratio was at 1:1, it stopped compressing and stayed that way after you turned Ratio up. Turning Ratio up quickly also no longer dips the sound to silence for a moment. Everything else, including your saved sessions, stays the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v5.0.0",
+    "version": "5.0.0",
+    "whatsNew": "60 factory presets for genres, instruments, vocals, mixing, mastering and tricks, each with its own macros: big knobs like Distortion, Punch or Air that move several controls at once, and that you can also make, name and set up yourself and save in your own presets. The rack now holds up to 12 modules, the module list folds away, the hardware modules get a Drive Cut that keeps the lows out of the saturation, and MultiSTRIP and all 32 module plugins have a new burnt orange look with seventies stripes. Your saved sessions and presets sound the same."
    }
   },
   "RefFOX": {
