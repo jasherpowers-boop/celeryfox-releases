@@ -183,14 +183,14 @@
   },
   "TapeFOX": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.2.0",
-    "version": "1.2.0",
-    "whatsNew": "Two tube machines, 1959 and THESTUD, with their tube circuits running live from the original schematics: 1959 is warm and thick, THESTUD is tight and sweet. The fox logo now shows a dot when a newer version is out. The other machines and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.2.1",
+    "version": "1.2.1",
+    "whatsNew": "Fixes a crash: if another plugin on the track sent one broken audio sample (a value that isn't a number, or is infinite), TapeFOX could take the whole DAW down. Such samples now pass like silence. Your DAW's own bypass now keeps TapeFOX's sound exactly in time with the other tracks, and switches without a click or old sound. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.2.0",
-    "version": "1.2.0",
-    "whatsNew": "Two tube machines, 1959 and THESTUD, with their tube circuits running live from the original schematics: 1959 is warm and thick, THESTUD is tight and sweet. The fox logo now shows a dot when a newer version is out. The other machines and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.2.1",
+    "version": "1.2.1",
+    "whatsNew": "Fixes a crash: if another plugin on the track sent one broken audio sample (a value that isn't a number, or is infinite), TapeFOX could take the whole DAW down. Such samples now pass like silence. Your DAW's own bypass now keeps TapeFOX's sound exactly in time with the other tracks, and switches without a click or old sound. The sound and your saved sessions stay the same."
    }
   },
   "ToneFOX": {
