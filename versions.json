@@ -3,14 +3,14 @@
  "products": {
   "AdaptDS": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/AdaptDS-v1.6.2",
-    "version": "1.6.2",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/AdaptDS-v1.6.3",
+    "version": "1.6.3",
+    "whatsNew": "Fixes a rare silence: if another plugin on the track sent one broken audio sample, AdaptDS went silent until you loaded it again. Such samples now pass like silence and the sound carries on. Your DAW's own bypass now keeps AdaptDS's sound exactly in time with the other tracks, and switches without a click or old sound. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/AdaptDS-v1.6.2",
-    "version": "1.6.2",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/AdaptDS-v1.6.3",
+    "version": "1.6.3",
+    "whatsNew": "Fixes a rare silence: if another plugin on the track sent one broken audio sample, AdaptDS went silent until you loaded it again. Such samples now pass like silence and the sound carries on. Your DAW's own bypass now keeps AdaptDS's sound exactly in time with the other tracks, and switches without a click or old sound. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
    }
   },
   "BandCOMP": {
@@ -99,14 +99,14 @@
   },
   "MatchPHASE": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MatchPHASE-v1.4.5",
-    "version": "1.4.5",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MatchPHASE-v1.4.6",
+    "version": "1.4.6",
+    "whatsNew": "Your DAW's own bypass now keeps MatchPHASE's sound exactly in time with the other tracks, and switches without a click or old sound. Broken audio samples from other plugins (values that aren't numbers) now pass like silence. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MatchPHASE-v1.4.5",
-    "version": "1.4.5",
-    "whatsNew": "Now also for Mac: one signed installer with the Audio Unit (Logic Pro, GarageBand) and the VST3, for Apple chips and Intel Macs with macOS 11 or later. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MatchPHASE-v1.4.6",
+    "version": "1.4.6",
+    "whatsNew": "Your DAW's own bypass now keeps MatchPHASE's sound exactly in time with the other tracks, and switches without a click or old sound. Broken audio samples from other plugins (values that aren't numbers) now pass like silence. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
    }
   },
   "MultiCOMP": {
