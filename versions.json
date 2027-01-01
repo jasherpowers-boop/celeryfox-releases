@@ -15,14 +15,14 @@
   },
   "BandCOMP": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.1.1",
-    "version": "2.1.1",
-    "whatsNew": "Fixes a rare silence: if another plugin on the track sent one broken audio sample, BandCOMP went silent until you loaded it again. Such samples now pass like silence and the sound carries on. Your DAW's own bypass now keeps BandCOMP's sound exactly in time with the other tracks, and switches without a click or old sound. Changing a band's saturation type while audio plays no longer clicks, and the LOW, MID and HIGH labels no longer sit on the 0 dB line. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.2.0",
+    "version": "2.2.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.1.1",
-    "version": "2.1.1",
-    "whatsNew": "Fixes a rare silence: if another plugin on the track sent one broken audio sample, BandCOMP went silent until you loaded it again. Such samples now pass like silence and the sound carries on. Your DAW's own bypass now keeps BandCOMP's sound exactly in time with the other tracks, and switches without a click or old sound. Changing a band's saturation type while audio plays no longer clicks, and the LOW, MID and HIGH labels no longer sit on the 0 dB line. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/BandCOMP-v2.2.0",
+    "version": "2.2.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    }
   },
   "CFEQ": {
