@@ -183,14 +183,14 @@
   },
   "TapeFOX": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.2.1",
-    "version": "1.2.1",
-    "whatsNew": "Fixes a crash: if another plugin on the track sent one broken audio sample (a value that isn't a number, or is infinite), TapeFOX could take the whole DAW down. Such samples now pass like silence. Your DAW's own bypass now keeps TapeFOX's sound exactly in time with the other tracks, and switches without a click or old sound. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.3.0",
+    "version": "1.3.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.2.1",
-    "version": "1.2.1",
-    "whatsNew": "Fixes a crash: if another plugin on the track sent one broken audio sample (a value that isn't a number, or is infinite), TapeFOX could take the whole DAW down. Such samples now pass like silence. Your DAW's own bypass now keeps TapeFOX's sound exactly in time with the other tracks, and switches without a click or old sound. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.3.0",
+    "version": "1.3.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    }
   },
   "ToneFOX": {
