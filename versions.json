@@ -207,14 +207,14 @@
   },
   "TransLIMIT": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v2.0.1",
-    "version": "2.0.1",
-    "whatsNew": "Fixes a rare fault: one broken audio sample from another plugin (a value that isn't a number) could leave TransLIMIT stuck at the ceiling until you loaded it again. Such samples now pass like silence. Your DAW's own bypass now keeps TransLIMIT's sound exactly in time with the other tracks, and switches without a click or old sound. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v2.1.0",
+    "version": "2.1.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v2.0.1",
-    "version": "2.0.1",
-    "whatsNew": "Fixes a rare fault: one broken audio sample from another plugin (a value that isn't a number) could leave TransLIMIT stuck at the ceiling until you loaded it again. Such samples now pass like silence. Your DAW's own bypass now keeps TransLIMIT's sound exactly in time with the other tracks, and switches without a click or old sound. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v2.1.0",
+    "version": "2.1.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    }
   },
   "TuneFOX": {
