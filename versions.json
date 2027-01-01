@@ -75,14 +75,14 @@
   },
   "ListFOX": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ListFOX-v1.0.0",
-    "version": "1.0.0",
-    "whatsNew": "First version of ListFOX: a to-do list and a notes page that are saved inside your song, with to-dos that remember their place in the song and light up when playback gets there, colored marks, drag to reorder, paste a whole list at once, undo, checklists as presets, and copy or save as text."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ListFOX-v1.1.0",
+    "version": "1.1.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ListFOX-v1.0.0",
-    "version": "1.0.0",
-    "whatsNew": "First version of ListFOX: a to-do list and a notes page that are saved inside your song, with to-dos that remember their place in the song and light up when playback gets there, colored marks, drag to reorder, paste a whole list at once, undo, checklists as presets, and copy or save as text."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ListFOX-v1.1.0",
+    "version": "1.1.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    }
   },
   "LushSPACE": {
