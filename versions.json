@@ -145,6 +145,18 @@
     "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the AAX plugins, the rack and all 32 MS- module plugins. The sound and your saved sessions stay the same."
    }
   },
+  "PolyFOX": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/PolyFOX-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "First release, with a new window: your sounds orbit a living core that moves with what you play, the filter is a ring around it, the envelopes are curves you drag on its edge, and everything opens with one click. Twice as many factory presets (312 in twelve categories, with new Arp and Hybrid sounds), each with four macros ready to play. The fox logo now shows a dot when a newer version is out."
+   },
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/PolyFOX-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "First release, with a new window: your sounds orbit a living core that moves with what you play, the filter is a ring around it, the envelopes are curves you drag on its edge, and everything opens with one click. Twice as many factory presets (312 in twelve categories, with new Arp and Hybrid sounds), each with four macros ready to play. The fox logo now shows a dot when a newer version is out."
+   }
+  },
   "RefFOX": {
    "mac": {
     "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RefFOX-v1.1.0",
