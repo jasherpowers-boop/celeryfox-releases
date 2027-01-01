@@ -1,16 +1,19 @@
 # Celeryfox plugins: downloads
 
-Audio plugins by Celeryfox for Windows (VST3) and Mac (Audio Unit and VST3). Every release of every plugin is published here.
+Audio plugins by Celeryfox for Windows (VST3, and AAX for Pro Tools) and Mac (Audio Unit and VST3). Every release of every plugin is published here.
 The plugins' source code is not public; this repository only holds the downloads.
 
 ## Download
 
 Open [Releases](https://github.com/jasherpowers-boop/celeryfox-releases/releases) and pick the newest
 release of the plugin you want, or use the links below. Under **Assets**, each release has a
-`...-Windows-Setup.exe` installer (recommended) and a `...-Windows-VST3.zip` for installing by hand.
+`...-Windows-Setup.exe` installer (recommended) and a zip for installing by hand.
 
 **Now for Mac:** a release with a `...-Mac.pkg` file also runs on Macs with macOS 11 or later, Apple chip or Intel. Every plugin
 below has one.
+
+**New for Pro Tools:** plugins marked **Also for Pro Tools** have an AAX version in the Windows installer. The others are getting
+one soon. Pro Tools on a Mac isn't supported yet.
 
 | Plugin | What it is | Latest download | Buy a license |
 |---|---|---|---|
@@ -28,7 +31,7 @@ below has one.
 | RefFOX | Free reference checker: drop in up to eight songs you love and flip between them and your mix with one click, at matched loudness. Loop a chorus, start at a marker or follow the DAW to compare two versions. Your mix stays untouched | [v1.0.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RefFOX-v1.0.0) | [Gumroad (free)](https://celeryfox.gumroad.com/l/reffox) |
 | RustFOX | Saturation and distortion, from one warm tube to total meltdown. 29 types worked out from real circuits, on the whole sound or only its lows, hits, sides or loud moments, with movement made easy and 44 factory presets. Turning up Drive changes the color, not the volume | [v1.0.1](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RustFOX-v1.0.1) | [Gumroad](https://celeryfox.gumroad.com/l/rustfox) |
 | ScopeFOX | Free metering in one window you arrange yourself: loudness (LUFS) against your own target, spectrum with a reference track, stereo and phase, spectrogram, waveform and VU needles. It only listens, so your sound stays untouched | [v1.0.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ScopeFOX-v1.0.0) | [Gumroad (free)](https://celeryfox.gumroad.com/l/scopefox) |
-| SmoothCLIP | Hard and soft clipper for louder drums, busses and mixes without a limiter's pumping. A live graph shows the clip curve and every peak it shaves off over the last 3 seconds, and the output never goes over the ceiling you set | [v2.3.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/SmoothCLIP-v2.3.0) | [Gumroad](https://celeryfox.gumroad.com/l/smoothclip) |
+| SmoothCLIP | Hard and soft clipper for louder drums, busses and mixes without a limiter's pumping. A live graph shows the clip curve and every peak it shaves off over the last 3 seconds, and the output never goes over the ceiling you set. **Also for Pro Tools** on Windows | [v2.3.0](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/SmoothCLIP-v2.3.0) | [Gumroad](https://celeryfox.gumroad.com/l/smoothclip) |
 | TapeFOX | Seven switchable tape machines in one: two tube recorders with live circuits, warm broadcast, gritty semi-pro, tight two-inch multitrack, very clean mastering, and KIT-4, a lo-fi cassette machine that reacts to what you play and never repeats. Wow and flutter, hiss, vinyl crackle, tape stop and Auto Gain | [v1.2.1](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TapeFOX-v1.2.1) | [Gumroad](https://celeryfox.gumroad.com/l/tapefox) |
 | ToneFOX | Guitar and bass amp suite: gate, four re-orderable pedals, six amps, and speaker cabinets with two mics (or your own IR). Bass rig with DI blend, plus graphic EQ, doubler, chorus, delay, reverb and tuner | [v1.0.4](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ToneFOX-v1.0.4) | [Gumroad](https://celeryfox.gumroad.com/l/tonefox) |
 | TransLIMIT | Transparent true-peak mastering limiter that gets loud without audible pumping. Three styles, SmoothCLIP clipper built in, bass control, full LUFS metering with a loudness target, and dither | [v2.0.1](https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/TransLIMIT-v2.0.1) | [Gumroad](https://celeryfox.gumroad.com/l/translimit) |
@@ -43,14 +46,15 @@ below has one.
    permission because plugins are installed for every user of the PC.
 2. Click through the steps. The installer puts the plugin in `C:\Program Files\Common Files\VST3`
    (for MultiSTRIP, the rack and all 32 module plugins), adds the user manual to **Start > Celeryfox**,
-   and adds an uninstaller.
+   and adds an uninstaller. Plugins that are also for Pro Tools show a tick box for the AAX plugin, already ticked if you have Pro Tools.
 3. Rescan plugins in your DAW.
 
 To update, run the newer installer. To uninstall, use **Settings > Apps > Installed apps > <Plugin> (Celeryfox)**.
 Your presets (in `Documents\Celeryfox`), license and saved sessions are kept.
 
 **Without the installer:** download the zip, unzip it and copy the `.vst3` bundle (for MultiSTRIP, also the
-`MultiSTRIP Modules` folder) to `C:\Program Files\Common Files\VST3`. Then rescan plugins in your DAW.
+`MultiSTRIP Modules` folder) to `C:\Program Files\Common Files\VST3`. For Pro Tools, copy the
+`.aaxplugin` folder from the zip to `C:\Program Files\Common Files\Avid\Audio\Plug-Ins`. Then rescan plugins in your DAW.
 
 ## Install on a Mac
 
