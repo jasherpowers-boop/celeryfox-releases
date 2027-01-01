@@ -27,26 +27,26 @@
   },
   "CFEQ": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CFEQ-v1.4.0",
-    "version": "1.4.0",
-    "whatsNew": "Right-click a dot and choose Split: a Side band gets a Mid band at the same frequency (and the other way round, or Left and Right), and a Stereo band splits into Mid and Side. The fox logo now shows a dot when a newer version is out."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CFEQ-v1.5.0",
+    "version": "1.5.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CFEQ-v1.4.0",
-    "version": "1.4.0",
-    "whatsNew": "Right-click a dot and choose Split: a Side band gets a Mid band at the same frequency (and the other way round, or Left and Right), and a Stereo band splits into Mid and Side. The fox logo now shows a dot when a newer version is out."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CFEQ-v1.5.0",
+    "version": "1.5.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    }
   },
   "CleanGATE": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CleanGATE-v1.5.3",
-    "version": "1.5.3",
-    "whatsNew": "Your DAW's own bypass now keeps CleanGATE's sound exactly in time with the other tracks, and switches without a click or old sound. SC Listen now plays exactly in time too. Broken audio samples from other plugins (values that aren't numbers) now pass like silence. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CleanGATE-v1.6.0",
+    "version": "1.6.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CleanGATE-v1.5.3",
-    "version": "1.5.3",
-    "whatsNew": "Your DAW's own bypass now keeps CleanGATE's sound exactly in time with the other tracks, and switches without a click or old sound. SC Listen now plays exactly in time too. Broken audio samples from other plugins (values that aren't numbers) now pass like silence. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CleanGATE-v1.6.0",
+    "version": "1.6.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    }
   },
   "FULLnessEQ": {
