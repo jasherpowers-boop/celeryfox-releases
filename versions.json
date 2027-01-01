@@ -147,26 +147,26 @@
   },
   "RustFOX": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RustFOX-v1.0.1",
-    "version": "1.0.1",
-    "whatsNew": "Fixes a crash: if another plugin on the track sent one broken audio sample (a value that isn't a number, or is infinite), RustFOX could take the whole DAW down. Such samples now pass like silence. Drive and Character no longer click when they jump (automation, presets). The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RustFOX-v1.1.0",
+    "version": "1.1.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RustFOX-v1.0.1",
-    "version": "1.0.1",
-    "whatsNew": "Fixes a crash: if another plugin on the track sent one broken audio sample (a value that isn't a number, or is infinite), RustFOX could take the whole DAW down. Such samples now pass like silence. Drive and Character no longer click when they jump (automation, presets). The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RustFOX-v1.1.0",
+    "version": "1.1.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    }
   },
   "ScopeFOX": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ScopeFOX-v1.0.0",
-    "version": "1.0.0",
-    "whatsNew": "First version of ScopeFOX: loudness (momentary, short term, integrated, range, true peak, PLR, PSR) with an editable target, loudness history, spectrum with up to three curves, average, peak hold and a reference track on the sidechain, spectrogram, polar and Lissajous scope with correlation in three bands, peak/RMS and K-system levels, VU and PPM needles and a scrolling waveform, in panels you can split, swap, resize and save as presets."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ScopeFOX-v1.1.0",
+    "version": "1.1.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ScopeFOX-v1.0.0",
-    "version": "1.0.0",
-    "whatsNew": "First version of ScopeFOX: loudness (momentary, short term, integrated, range, true peak, PLR, PSR) with an editable target, loudness history, spectrum with up to three curves, average, peak hold and a reference track on the sidechain, spectrogram, polar and Lissajous scope with correlation in three bands, peak/RMS and K-system levels, VU and PPM needles and a scrolling waveform, in panels you can split, swap, resize and save as presets."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ScopeFOX-v1.1.0",
+    "version": "1.1.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    }
   },
   "SmoothCLIP": {
