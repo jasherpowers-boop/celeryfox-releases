@@ -176,9 +176,9 @@
     "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/SmoothCLIP-v2.2.1",
-    "version": "2.2.1",
-    "whatsNew": "Your DAW's own bypass now keeps SmoothCLIP's sound exactly in time with the other tracks, and switches without a click or old sound. Broken audio samples from other plugins (values that aren't numbers) now pass like silence. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/SmoothCLIP-v2.3.0",
+    "version": "2.3.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    }
   },
   "TapeFOX": {
