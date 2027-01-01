@@ -231,38 +231,38 @@
   },
   "VintageEQSuite": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VintageEQSuite-v1.3.1",
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VintageEQSuite-v1.4.0",
     "plugins": {
-     "BodyEQ": "1.0.4",
-     "ColossusEQ": "1.0.3",
-     "CurveFOX": "1.0.4",
-     "JapaneseEQ": "1.0.3",
-     "MassterEQ": "1.0.2",
-     "PassiveTUBE": "1.0.3",
-     "SMTekEQ": "1.0.3",
-     "ScarletFOX": "1.0.3",
-     "SwissEQ": "1.0.3",
-     "XformEQ": "1.0.3"
+     "BodyEQ": "1.1.0",
+     "ColossusEQ": "1.1.0",
+     "CurveFOX": "1.1.0",
+     "JapaneseEQ": "1.1.0",
+     "MassterEQ": "1.1.0",
+     "PassiveTUBE": "1.1.0",
+     "SMTekEQ": "1.1.0",
+     "ScarletFOX": "1.1.0",
+     "SwissEQ": "1.1.0",
+     "XformEQ": "1.1.0"
     },
-    "version": "1.3.1",
-    "whatsNew": "Fixes for all ten EQs. If another plugin on the track sent one broken audio sample (a value that isn't a number, or is infinite), PassiveTUBE and ScarletFOX could take the whole DAW down and the others went silent until you loaded them again: such samples now pass like silence. PassiveTUBE no longer crashes in projects at 22.05 kHz or below. Your DAW's own bypass keeps the EQs exactly in time with the other tracks, and the stereo mode switches of PassiveTUBE and CurveFOX no longer click. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
+    "version": "1.4.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the AAX plugins of all ten EQs. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VintageEQSuite-v1.3.1",
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/VintageEQSuite-v1.4.0",
     "plugins": {
-     "BodyEQ": "1.0.4",
-     "ColossusEQ": "1.0.3",
-     "CurveFOX": "1.0.4",
-     "JapaneseEQ": "1.0.3",
-     "MassterEQ": "1.0.2",
-     "PassiveTUBE": "1.0.3",
-     "SMTekEQ": "1.0.3",
-     "ScarletFOX": "1.0.3",
-     "SwissEQ": "1.0.3",
-     "XformEQ": "1.0.3"
+     "BodyEQ": "1.1.0",
+     "ColossusEQ": "1.1.0",
+     "CurveFOX": "1.1.0",
+     "JapaneseEQ": "1.1.0",
+     "MassterEQ": "1.1.0",
+     "PassiveTUBE": "1.1.0",
+     "SMTekEQ": "1.1.0",
+     "ScarletFOX": "1.1.0",
+     "SwissEQ": "1.1.0",
+     "XformEQ": "1.1.0"
     },
-    "version": "1.3.1",
-    "whatsNew": "Fixes for all ten EQs. If another plugin on the track sent one broken audio sample (a value that isn't a number, or is infinite), PassiveTUBE and ScarletFOX could take the whole DAW down and the others went silent until you loaded them again: such samples now pass like silence. PassiveTUBE no longer crashes in projects at 22.05 kHz or below. Your DAW's own bypass keeps the EQs exactly in time with the other tracks, and the stereo mode switches of PassiveTUBE and CurveFOX no longer click. The fox logo now shows a dot when a newer version is out. The sound and your saved sessions stay the same."
+    "version": "1.4.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the AAX plugins of all ten EQs. The sound and your saved sessions stay the same."
    }
   },
   "VocalLINK": {
