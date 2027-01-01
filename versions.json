@@ -87,9 +87,9 @@
   },
   "LushSPACE": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/LushSPACE-v1.3.0",
-    "version": "1.3.0",
-    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/LushSPACE-v1.4.0",
+    "version": "1.4.0",
+    "whatsNew": "71 factory presets in nine groups, from a simple vocal plate to shimmer clouds and reversed halls, at the top of the preset list. On an effects send, they leave Kill Dry and Dry/Wet as you set them. The sound and your saved sessions stay the same."
    },
    "windows": {
     "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/LushSPACE-v1.4.0",
