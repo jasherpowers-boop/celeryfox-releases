@@ -37,6 +37,13 @@
     "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    }
   },
+  "ChannelStrips": {
+   "windows": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ChannelStrips-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "First release: twelve console channel strips, each with its own installer and license key, or all of them in one bundle. For Windows (VST3, and AAX for Pro Tools) and Mac."
+   }
+  },
   "CleanGATE": {
    "mac": {
     "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/CleanGATE-v1.6.0",
