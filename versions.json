@@ -147,14 +147,14 @@
   },
   "RustFOX": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RustFOX-v1.1.0",
-    "version": "1.1.0",
-    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RustFOX-v1.2.0",
+    "version": "1.2.0",
+    "whatsNew": "A new look to match the name: old cream paint on rusty metal, and the harder you turn up Drive, the more paint flakes off. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RustFOX-v1.1.0",
-    "version": "1.1.0",
-    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/RustFOX-v1.2.0",
+    "version": "1.2.0",
+    "whatsNew": "A new look to match the name: old cream paint on rusty metal, and the harder you turn up Drive, the more paint flakes off. The sound and your saved sessions stay the same."
    }
   },
   "ScopeFOX": {
