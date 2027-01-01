@@ -12,8 +12,8 @@ release of the plugin you want, or use the links below. Under **Assets**, each r
 **Now for Mac:** a release with a `...-Mac.pkg` file also runs on Macs with macOS 11 or later, Apple chip or Intel. Every plugin
 below has one.
 
-**New for Pro Tools:** plugins marked **Also for Pro Tools** have an AAX version in the Windows installer. The others are getting
-one soon. Pro Tools on a Mac isn't supported yet.
+**New for Pro Tools:** plugins marked **Also for Pro Tools** have an AAX version in the Windows installer.
+Pro Tools on a Mac isn't supported yet.
 
 | Plugin | What it is | Latest download | Buy a license |
 |---|---|---|---|
