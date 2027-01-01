@@ -38,6 +38,11 @@
    }
   },
   "ChannelStrips": {
+   "mac": {
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ChannelStrips-v1.0.0",
+    "version": "1.0.0",
+    "whatsNew": "First release: twelve console channel strips, each with its own installer and license key, or all of them in one bundle. For Windows (VST3, and AAX for Pro Tools) and Mac."
+   },
    "windows": {
     "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/ChannelStrips-v1.0.0",
     "version": "1.0.0",
