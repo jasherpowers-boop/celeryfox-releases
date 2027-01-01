@@ -51,14 +51,14 @@
   },
   "FULLnessEQ": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FULLnessEQ-v1.10.1",
-    "version": "1.10.1",
-    "whatsNew": "Switching FULLness EQ back on in your DAW no longer lets a moment of old sound out. Broken audio samples from other plugins (values that aren't numbers) now pass like silence. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FULLnessEQ-v1.11.0",
+    "version": "1.11.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FULLnessEQ-v1.10.1",
-    "version": "1.10.1",
-    "whatsNew": "Switching FULLness EQ back on in your DAW no longer lets a moment of old sound out. Broken audio samples from other plugins (values that aren't numbers) now pass like silence. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/FULLnessEQ-v1.11.0",
+    "version": "1.11.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the new AAX plugin. The sound and your saved sessions stay the same."
    }
   },
   "FreqSPACE": {
