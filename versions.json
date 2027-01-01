@@ -123,14 +123,14 @@
   },
   "MultiSTRIP": {
    "mac": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v5.1.1",
-    "version": "5.1.1",
-    "whatsNew": "Fixes a crash: if another plugin on the track sent one broken audio sample (a value that isn't a number, or is infinite), the rack and most of the MS- module plugins could take the whole DAW down. Such samples now pass like silence. Your DAW's own bypass keeps the sound exactly in time with the other tracks, a rack with an echo or a reverb tells your DAW to let it ring out at the end, the consoles' High and Low Pass switch without a click, and the MS- plugins' own Input is listed as Input Trim in your DAW, so it no longer shares its name with the unit's Input. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v5.2.0",
+    "version": "5.2.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the AAX plugins, the rack and all 32 MS- module plugins. The sound and your saved sessions stay the same."
    },
    "windows": {
-    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v5.1.1",
-    "version": "5.1.1",
-    "whatsNew": "Fixes a crash: if another plugin on the track sent one broken audio sample (a value that isn't a number, or is infinite), the rack and most of the MS- module plugins could take the whole DAW down. Such samples now pass like silence. Your DAW's own bypass keeps the sound exactly in time with the other tracks, a rack with an echo or a reverb tells your DAW to let it ring out at the end, the consoles' High and Low Pass switch without a click, and the MS- plugins' own Input is listed as Input Trim in your DAW, so it no longer shares its name with the unit's Input. The sound and your saved sessions stay the same."
+    "page": "https://github.com/jasherpowers-boop/celeryfox-releases/releases/tag/MultiSTRIP-v5.2.0",
+    "version": "5.2.0",
+    "whatsNew": "Now also for Pro Tools on Windows: the installer has a tick box for the AAX plugins, the rack and all 32 MS- module plugins. The sound and your saved sessions stay the same."
    }
   },
   "RefFOX": {
